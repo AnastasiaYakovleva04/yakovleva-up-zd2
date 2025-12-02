@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">WorldCinema</string>
+    <string name="email">E-mail</string>
+    <string name="enter_email">you@example.com</string>
+    <string name="pass">Пароль</string>
+    <string name="enter_pass">Ваш пароль</string>
+    <string name="login">Войти</string>
+    <string name="community">Обсуждения</string>
+    <string name="favorite">Избранное</string>
+</resources>
